@@ -1,0 +1,72 @@
+@import url('exames.css');
+
+/* CARDS E CONTAINERS DA PÁGINA */
+.profile-card, .profile-settings-box {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #eef2f6;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.01);
+}
+
+.box-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* AVATAR DO MÉDICO */
+.profile-avatar-giant {
+    width: 90px;
+    height: 90px;
+    background-color: #eef8f3;
+    color: #198754;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+}
+
+.profile-name-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 4px;
+}
+
+.badge-esp {
+    background-color: #eff6ff;
+    color: #3b82f6;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 30px;
+}
+
+.profile-mini-details p {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+/* FORMULÁRIO CUSTOMIZADO */
+.custom-input {
+    height: 48px;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    font-size: 14px;
+    padding-left: 16px !important;
+    box-shadow: none !important;
+}
+
+.custom-input:focus {
+    border-color: #198754 !important;
+}
+
+.btn-save-profile {
+    height: 48px;
+    padding: 0 28px;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 12px;
+}

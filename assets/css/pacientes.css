@@ -1,0 +1,203 @@
+/* ==========================================================================
+   RESET & ESTRUTURA BASE (Mantendo consistência visual)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8fafc;
+    color: #333;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR E TOPBAR */
+.sidebar { width: 260px; background: #fff; border-right: 1px solid #eef2f6; display: flex; flex-direction: column; position: fixed; height: 100vh; z-index: 100; }
+.sidebar-brand { padding: 24px; }
+.sidebar-brand img { height: 40px; }
+.sidebar-menu { display: flex; flex-direction: column; padding: 10px 14px; gap: 4px; }
+.menu-item { display: flex; align-items: center; padding: 12px 16px; color: #64748b; text-decoration: none; font-weight: 500; font-size: 15px; border-radius: 12px; }
+.menu-item i { width: 24px; font-size: 18px; margin-right: 12px; }
+.menu-item:hover, .menu-item.active { background-color: #eef8f3; color: #198754; }
+.menu-separator { height: 1px; background-color: #e2e8f0; margin: 15px 16px; }
+.menu-item.logout:hover { background-color: #fef2f2; color: #dc2626; }
+.main-content { flex: 1; margin-left: 260px; display: flex; flex-direction: column; }
+.topbar { height: 75px; background: #fff; padding: 0 40px; display: flex; align-items: center; border-bottom: 1px solid #eef2f6; }
+.topbar-right { display: flex; align-items: center; gap: 25px; }
+.notification-icon { font-size: 22px; color: #64748b; position: relative; }
+.notification-icon .badge { position: absolute; top: 2px; right: 2px; width: 8px; height: 8px; background: #198754; border-radius: 50%; }
+.user-profile { display: flex; align-items: center; gap: 12px; }
+.user-name { font-weight: 600; font-size: 15px; color: #1e293b; display: block;}
+.user-crm { font-size: 12px; color: #64748b; display: block;}
+.user-avatar { width: 42px; height: 42px; background: #e2e8f0; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+
+.content-body { padding: 40px; }
+.dashboard-header h1 { font-size: 28px; font-weight: 700; color: #1e293b; }
+.dashboard-header p { color: #64748b; }
+
+/* ==========================================================================
+   BARRA DE AÇÃO (BUSCA & NOVO)
+   ========================================================================== */
+.action-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 440px; /* Mantém o tamanho padrão do seu protótipo */
+}
+
+.search-input {
+    height: 48px;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    padding-left: 20px !important;
+    padding-right: 45px !important;
+    font-size: 14px;
+    box-shadow: none !important;
+    background-color: #ffffff;
+}
+.search-input:focus {
+    border-color: #198754 !important;
+}
+
+.search-icon {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+.btn-new-patient {
+    background-color: #198754;
+    border: none;
+    font-weight: 500;
+    font-size: 15px;
+    height: 48px;
+    padding: 0 24px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+.btn-new-patient:hover { background-color: #0d4d29; }
+
+/* ==========================================================================
+   TABELA DE PACIENTES
+   ========================================================================== */
+.patients-table-container {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid #eef2f6;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.01);
+}
+
+.patients-table thead th {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+    border-bottom: 2px solid #f1f5f9;
+    padding: 16px 12px;
+}
+
+.patients-table tbody tr {
+    border-bottom: 1px solid #f1f5f9;
+}
+.patients-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.patients-table tbody td {
+    padding: 20px 12px;
+    font-size: 15px;
+    color: #475569;
+}
+
+.patient-name-cell {
+    font-weight: 600;
+    color: #1e293b !important;
+}
+
+/* BOTÕES DE AÇÃO NA TABELA */
+.action-buttons-cell {
+    white-space: nowrap;
+}
+
+.btn-table-action {
+    color: #475569;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s;
+    margin-left: 6px;
+}
+.btn-table-action:hover {
+    color: #198754;
+}
+
+/* ==========================================================================
+   PAGINAÇÃO CUSTOMIZADA
+   ========================================================================== */
+.pagination {
+    gap: 6px;
+}
+
+.page-item .page-link {
+    border: 1px solid #e2e8f0;
+    color: #64748b;
+    border-radius: 8px !important;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: none !important;
+    transition: all 0.2s;
+}
+
+.page-item.active .page-link {
+    background-color: #198754;
+    border-color: #198754;
+    color: #ffffff;
+}
+
+.page-item:not(.active):not(.disabled) .page-link:hover {
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE
+   ========================================================================== */
+@media (max-width: 991px) {
+    .sidebar { left: -260px; }
+    .sidebar.active { left: 0; }
+    .main-content { margin-left: 0; }
+    .topbar { padding: 0 20px; }
+    .content-body { padding: 20px; }
+    .action-bar { flex-direction: column; align-items: stretch; gap: 12px; }
+    .search-wrapper { max-width: 100%; }
+    .btn-new-patient { justify-content: center; }
+}

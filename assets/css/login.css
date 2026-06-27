@@ -1,0 +1,290 @@
+
+/* ===================================
+   RESET
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#eef8f3,#ffffff);
+    min-height:100vh;
+}
+
+/* ===================================
+   CENTRALIZAÇÃO DA PÁGINA
+=================================== */
+
+.page-login{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+/* ===================================
+   CARD PRINCIPAL
+=================================== */
+
+.login-box{
+    width:100%;
+    max-width:1100px;
+    height:650px;
+    background:#fff;
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 25px 60px rgba(0,0,0,.08);
+}
+
+/* força altura do bootstrap */
+.login-box .row{
+    height:100%;
+}
+
+/* colunas ocupam altura total */
+.login-box .col-lg-5,
+.login-box .col-lg-7{
+    height:100%;
+}
+
+/* ===================================
+   LADO ESQUERDO
+=================================== */
+
+.left-panel{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fff;
+    border-right:1px solid #ececec;
+    padding:60px;
+}
+
+.left-panel .content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+/* LOGO */
+.logo{
+    width:240px;
+    max-width:100%;
+    height:auto;
+    margin-bottom:25px;
+}
+
+/* TEXTO */
+.descricao{
+    font-size:20px;
+    color:#6b7280;
+    line-height:32px;
+}
+
+/* ===================================
+   LADO DIREITO
+=================================== */
+
+.right-panel{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:70px;
+    background:#fff;
+}
+
+/* CARD FORM */
+.login-card{
+    width:100%;
+    max-width:520px;
+}
+
+/* TÍTULO */
+.login-card h2{
+    font-size:54px;
+    font-weight:700;
+    color:#0d4d29;
+}
+
+.subtitle{
+    font-size:22px;
+    color:#6b7280;
+    margin-bottom:35px;
+}
+
+/* ===================================
+   LABELS
+=================================== */
+
+label{
+    font-weight:600;
+    font-size:16px;
+    color:#333;
+    margin-bottom:8px;
+}
+
+/* ===================================
+   INPUT GROUP (CORRETO - SEM SUMIR INPUT)
+=================================== */
+
+
+.input-group{
+    display:flex;
+    align-items:stretch;
+    width:100%;
+}
+
+/* ÍCONE ESQUERDO */
+.input-group-text{
+    background:#fff !important;
+    border:1px solid #d9d9d9 !important;
+    border-right:0 !important;
+    border-radius:12px 0 0 12px !important;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 14px;
+    height:46px;
+}
+
+/* INPUT */
+.form-control{
+    height:46px;
+    border:1px solid #d9d9d9 !important;
+    border-left:0 !important;
+    border-right:0 !important;
+    border-radius:0 !important;
+    box-shadow:none !important;
+    padding:0 12px;
+}
+
+/* BOTÃO OLHO */
+#mostrarSenha{
+    height:46px;
+    width:46px;
+    border:1px solid #d9d9d9 !important;
+    border-left:0 !important;
+    border-radius:0 12px 12px 0 !important;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* FOCO LIMPO (SEM QUEBRAR) */
+.form-control:focus{
+    border-color:#198754 !important;
+    box-shadow:none !important;
+}
+/* ===================================
+   ESQUECEU SENHA
+=================================== */
+
+.esqueceu{
+    color:#198754;
+    text-decoration:none;
+    font-weight:500;
+    font-size:15px;
+}
+
+/* ===================================
+   BOTÃO LOGIN
+=================================== */
+
+.btn-login{
+    height:58px;
+    border-radius:12px;
+    background:#198754;
+    border:none;
+    font-size:20px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-login:hover{
+    background:#157347;
+    transform:translateY(-2px);
+}
+
+/* ===================================
+   DIVIDER
+=================================== */
+
+.divider{
+    display:flex;
+    align-items:center;
+    margin:35px 0;
+}
+
+.divider::before,
+.divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:#ddd;
+}
+
+.divider span{
+    margin:0 15px;
+    color:#777;
+}
+
+/* ===================================
+   CADASTRO
+=================================== */
+
+.cadastro{
+    text-align:center;
+    font-size:15px;
+}
+
+.cadastro a{
+    color:#198754;
+    font-weight:600;
+    text-decoration:none;
+}
+
+/* ===================================
+   RESPONSIVO
+=================================== */
+
+@media(max-width:991px){
+
+    .login-box{
+        height:auto;
+        border-radius:18px;
+    }
+
+    .login-box .row{
+        height:auto;
+    }
+
+    .left-panel{
+        border-right:none;
+        border-bottom:1px solid #eee;
+        padding:40px;
+    }
+
+    .logo{
+        width:180px;
+    }
+
+    .login-card h2{
+        font-size:38px;
+    }
+
+    .subtitle{
+        font-size:18px;
+    }
+
+    .right-panel{
+        padding:40px 25px;
+    }
+}
